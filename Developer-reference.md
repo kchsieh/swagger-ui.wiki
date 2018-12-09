@@ -1,9 +1,12 @@
 ## build new dist files
 ```
 > # check out the release from log history
-> # make the changes
+> # create new branch and make the changes
 > npm install
 > npm build
+> # commit changes
+> # push new branch to github
+> # on github.com, tag the release (same release number plus '-ucberkeley') as for UC Berkeley 
 ```
 ## run into issue when doing npm install (installing node-sass error)
 ```
