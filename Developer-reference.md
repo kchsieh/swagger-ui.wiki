@@ -13,5 +13,5 @@
 > npm install node-sass
 > npm audit fix --force
 > npm run dev
-> # to stop the webpack sever: Ctrl-C
+> # to stop the webpack server: Ctrl-C
 ```
